@@ -170,6 +170,8 @@ dependencies {
     implementation("com.google.zxing:core:3.5.3")
     // Waze direct backend: lite protobuf runtime for the app protocol.
     implementation("com.google.protobuf:protobuf-javalite:4.35.0")
+    // On-device LLM runtime for the optional offline AI explainer (LiteRT-LM, Kotlin API).
+    implementation("com.google.ai.edge.litertlm:litertlm-android:0.21.0")
 
     // OpenStreetMap map view (Apache-2.0, no API key). Tiles are the only network use.
     implementation("org.osmdroid:osmdroid-android:6.1.20")
