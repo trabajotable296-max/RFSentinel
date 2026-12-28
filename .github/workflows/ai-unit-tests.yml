@@ -30,8 +30,8 @@ jobs:
       - name: Make gradlew executable
         run: chmod +x gradlew
 
-      - name: Run AiRouterTest (FOSS flavor, no Mapbox or NDK needed)
-        run: ./gradlew testFossDebugUnitTest --tests "com.rfsentinel.app.ai.AiRouterTest" --stacktrace
+      - name: Run AI package tests (FOSS flavor, no Mapbox or NDK needed)
+        run: ./gradlew testFossDebugUnitTest --tests "com.rfsentinel.app.ai.*" --stacktrace
 
       - name: Upload test reports
         if: always()
