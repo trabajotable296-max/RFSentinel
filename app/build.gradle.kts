@@ -171,7 +171,9 @@ dependencies {
     // Waze direct backend: lite protobuf runtime for the app protocol.
     implementation("com.google.protobuf:protobuf-javalite:4.35.0")
     // On-device LLM runtime for the optional offline AI explainer (LiteRT-LM, Kotlin API).
-    implementation("com.google.ai.edge.litertlm:litertlm-android:0.21.0")
+    // 0.16.1 is the newest release built with Kotlin metadata 2.3; 0.17 and later need a Kotlin 2.3+ compiler
+    // (this project's compiler is 2.2.0), so do not raise it without raising Kotlin first.
+    implementation("com.google.ai.edge.litertlm:litertlm-android:0.16.1")
 
     // OpenStreetMap map view (Apache-2.0, no API key). Tiles are the only network use.
     implementation("org.osmdroid:osmdroid-android:6.1.20")
